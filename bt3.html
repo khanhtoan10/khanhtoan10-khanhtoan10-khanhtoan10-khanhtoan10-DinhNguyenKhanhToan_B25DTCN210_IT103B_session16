@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lọc sản phẩm</title>
+
+    <style>
+      body {
+        font-family: Arial;
+        text-align: center;
+        margin-top: 50px;
+      }
+
+      select,
+      button {
+        padding: 8px;
+        margin: 10px;
+      }
+
+      .product {
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin: 10px auto;
+        width: 200px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Lọc sản phẩm theo danh mục</h2>
+
+    <select id="category">
+      <option value="all">Tất cả</option>
+      <option value="phone">Điện thoại</option>
+      <option value="laptop">Laptop</option>
+    </select>
+
+    <button id="btn">Lọc</button>
+
+    <div id="list"></div>
+
+    <script src="./bt3.js"></script>
+  </body>
+</html>
